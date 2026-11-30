@@ -3,3 +3,6 @@ out/
 BRIEF.md
 *.log
 transcripts.tar.gz
+
+bundle.tar.gz
+check.json
